@@ -1,0 +1,5 @@
+{
+  "name": "screen-angle-tool",
+  "version": "1.0.0",
+  "dependencies": { "express": "*", "multer": "*" }
+}
